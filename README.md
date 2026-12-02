@@ -12,7 +12,7 @@ nauci-dizajn-webinar/
 ├── css/style.css     stilovi (desktop, tablet, mobilni)
 ├── js/main.js        odbrojavanje + iskačuća forma
 └── images/           sve fotografije i logo
-    ├── logo.svg
+    ├── logo.svg                trenutno se ne koristi na stranici (za podnožje ili favicon)
     ├── nikola-brojac.webp      Nikola naslonjen na brojač (hero)
     ├── nikola-predavanje.webp  sekcija „Ko je Nikola”
     ├── justin-nikola.webp      Justinova priča
