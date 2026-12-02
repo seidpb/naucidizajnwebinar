@@ -29,6 +29,10 @@ nauci-dizajn-webinar/
 3. Posle minut-dva sajt je na `https://<korisnik>.github.io/<repozitorijum>/`.
 4. Za sopstveni domen: u istom meniju upiši domen u **Custom domain** i podesi DNS kod registra.
 
+## Kad menjaš CSS ili JS
+
+U `index.html` povećaj broj verzije u linkovima (`css/style.css?v=3` → `?v=4`, isto za `js/main.js`). Tako pregledači i GitHub Pages odmah učitaju novi fajl umesto starog iz keša.
+
 ## Pre objavljivanja treba popuniti
 
 - [ ] **Forma:** u `index.html` (traži `TODO`) upiši `action` URL forme iz email servisa (MailerLite, ActiveCampaign, Zoom registracija…). Polja se zovu `ime` i `email`. Proveri da li servis traži drugačije nazive polja. Dok je `action="#"`, prijava se ne šalje nigde, nego se samo prikazuje poruka zahvalnosti.
