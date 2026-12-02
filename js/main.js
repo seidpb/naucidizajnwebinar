@@ -5,6 +5,13 @@
 (function () {
   'use strict';
 
+  // ---------- 0. Visina trake na vrhu (da Nikola stoji tačno na dnu prvog ekrana) ----------
+  var bar = document.querySelector('.problem-bar');
+  var hero = document.querySelector('.hero');
+  function setBar() { if (bar && hero) hero.style.setProperty('--bar-h', bar.offsetHeight + 'px'); }
+  setBar();
+  window.addEventListener('resize', setBar);
+
   // ---------- 1. Odbrojavanje ----------
   // Početak webinara: petak, 11. decembar 2026. u 19:00 po beogradskom vremenu (CET, UTC+1)
   var START = new Date('2026-12-11T19:00:00+01:00').getTime();
